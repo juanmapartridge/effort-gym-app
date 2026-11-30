@@ -9,3 +9,6 @@ yarn-error.*
 .DS_Store
 *.local
 
+
+# Local Netlify folder
+.netlify
